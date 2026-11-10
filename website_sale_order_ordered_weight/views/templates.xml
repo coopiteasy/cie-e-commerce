@@ -9,7 +9,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
         <xpath expr="//div[@id='cart_total']/table/tr[last()]">
             <tr id="order_ordered_total_weight">
                 <td class="text-end border-0">
-                    Weight of products (<span
+                    Weight (<span
                         t-out="request.env['product.template'].sudo()._get_weight_uom_name_from_ir_config_parameter()"
                     />)
                 </td>
