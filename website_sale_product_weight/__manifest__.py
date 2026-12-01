@@ -7,7 +7,7 @@
     "summary": "Display the weight of a product on the e-commerce product page",
     "version": "16.0.1.0.0",
     "category": "Website",
-    "website": "https://coopiteasy.be",
+    "website": "https://github.com/coopiteasy/cie-e-commerce",
     "author": "Coop IT Easy SC",
     "license": "AGPL-3",
     "depends": [
