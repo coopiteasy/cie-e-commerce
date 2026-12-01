@@ -11,7 +11,7 @@
     "license": "AGPL-3",
     "category": "Website",
     "author": "Coop IT Easy SC",
-    "website": "https://coopiteasy.be",
+    "website": "https://github.com/coopiteasy/cie-e-commerce",
     "depends": [
         "website_auto_publish",
         "website_sale_stock",

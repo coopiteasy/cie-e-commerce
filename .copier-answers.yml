@@ -21,7 +21,7 @@ repo_description: Modules aiming to support e-commerce-specific needs. This incl
     all the new website_sale-related modules included in version 16.0.
 repo_name: Coop IT Easy e-commerce Odoo addons
 repo_slug: cie-e-commerce
-repo_website: https://coopiteasy.be
+repo_website: https://github.com/coopiteasy/cie-e-commerce
 use_pyproject_toml: false
 use_ruff: false
 

@@ -7,7 +7,7 @@
     "summary": "Show the ordered weight on the cart",
     "version": "16.0.1.0.0",
     "category": "E-commerce",
-    "website": "https://coopiteasy.be",
+    "website": "https://github.com/coopiteasy/cie-e-commerce",
     "author": "Coop IT Easy SC",
     "maintainers": ["remytms"],
     "license": "AGPL-3",
