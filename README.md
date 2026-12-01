@@ -23,6 +23,7 @@ addon | version | maintainers | summary
 --- | --- | --- | ---
 [website_auto_publish](website_auto_publish/) | 16.0.1.0.0 |  | Base module for automatic (un)publishing
 [website_sale_delivery_product_restriction](website_sale_delivery_product_restriction/) | 16.0.1.0.0 |  | Allow some product to be shipped only by some delivery carrier and also on eCommerce
+[website_sale_order_ordered_weight](website_sale_order_ordered_weight/) | 16.0.1.0.0 | <a href='https://github.com/remytms'><img src='https://github.com/remytms.png' width='32' height='32' style='border-radius:50%;' alt='remytms'/></a> | Show the ordered weight on the cart
 [website_sale_product_weight](website_sale_product_weight/) | 16.0.1.0.0 |  | Display the weight of a product on the e-commerce product page
 [website_sale_stock_auto_publish](website_sale_stock_auto_publish/) | 16.0.1.0.0 |  | Allows the automatic (un)publishing of products according to the stock level
 
